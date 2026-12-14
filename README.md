@@ -281,3 +281,13 @@ Only exported JPEG derivatives are included in this repository.
 Maintained by  
 **Alan Richardson**  
 Kinghorn Information Sources
+
+## Ship Yard Model page
+
+`shipyard-model.html` presents the working reconstruction around 1895 and an appeal for further evidence. Links appear on Home and Industrial history. Page-specific styling is in `shipyard-model.css`.
+
+The silent tour is `videos/abden-shipyard-tour.mp4` (H.264 MP4); its poster is `images/abden-shipyard-model.jpg`. English tour notes are in `videos/abden-shipyard-tour-en.vtt`. Replace the video and poster together, and revise the timed notes and written description if the tour changes. A camera path is retained in the Blender project for regenerating the tour.
+
+Historical introduction: Kirkcaldy in 50 Objects, *John Key — Engineer and Shipbuilder*, p. 18, for the two earlier proposed sites; Dorothea Kindley, *The Abden Shipyard*, pp. 2–3, for yard preparation and the first launch. “Third site considered” describes the sequence of these locations rather than a documented formal ranking.
+
+Tour capture: Blender camera `Website tour — 80second shipyard and crane camera`, frames 1–1600 at 20 fps, 1280×720. The usual model viewport and reference camera are restored after export.

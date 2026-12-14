@@ -1,0 +1,17 @@
+/* Styles scoped to the shipyard model page. */
+.shipyard-model { padding: 1.2rem clamp(1rem, 3vw, 2.4rem) 2rem; }
+.shipyard-model h2 { margin: .25rem 0; }
+.model-breadcrumb, .model-source-note { font-size: .95rem; }
+.model-subtitle { color: #57483f; font-size: 1.15rem; }
+.shipyard-model section { margin-top: 1.8rem; }
+.model-appeal { border-left: 4px solid #a47864; padding: .1rem 1.2rem; background: #f2ecd5; }
+.model-appeal h3 { margin-top: .65rem; }
+.model-tour { margin: 1rem 0; }
+.model-tour video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #252929; border: 1px solid #86786c; box-sizing: border-box; }
+.model-tour figcaption { font-size: .95rem; color: #51483f; margin-top: .6rem; }
+.model-tour-description { margin: 1rem 0; }
+.model-tour-description summary { cursor: pointer; font-weight: bold; }
+.model-tour-description p { margin-top: .75rem; }
+.shipyard-model a:focus-visible, .shipyard-model summary:focus-visible { outline: 2px solid #0645ad; outline-offset: 3px; }
+@media (max-width: 991px) { .shipyard-model { margin-top: 90px; } }
+@media (max-width: 600px) { .shipyard-model { margin-top: 76px; } }
