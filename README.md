@@ -290,4 +290,4 @@ The silent tour is `videos/abden-shipyard-tour.mp4` (H.264 MP4); its poster is `
 
 Historical introduction: Kirkcaldy in 50 Objects, *John Key — Engineer and Shipbuilder*, p. 18, for the two earlier proposed sites; Dorothea Kindley, *The Abden Shipyard*, pp. 2–3, for yard preparation and the first launch. “Third site considered” describes the sequence of these locations rather than a documented formal ranking.
 
-Tour capture: Blender camera `Website tour — 80second shipyard and crane camera`, frames 1–1600 at 20 fps, 1280×720. The usual model viewport and reference camera are restored after export.
+Current tour (17 December 2026): camera `Website tour — full rotation on 1895 map`, frames 1–1600 at 20 fps, 1280×720. One full 360° orbit, fitted closely to actual visible geometry, with the 1895 map working surface enabled. The usual model viewport and reference camera are restored after export. The previous tour is archived in the Abden project, outside this website repository.
